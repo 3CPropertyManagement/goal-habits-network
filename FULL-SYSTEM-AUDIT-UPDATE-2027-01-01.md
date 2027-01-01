@@ -12,7 +12,7 @@ Public-safe summary for the Goal Habits Network. This update records entity role
 
 ## AASSIL
 
-**AASSIL** means **Artificial Autonomous System Intelligence Law**: the governance framework under which autonomous and AI-assisted systems operate only within documented human authority, defined permissions, auditability, and human sign-off requirements.
+**AASSIL** means **Agentic Autonomous Smart System Intelligence Logistics**: the governance framework under which autonomous and AI-assisted systems operate only within documented human authority, defined permissions, auditability, and human sign-off requirements.
 
 ## Glass Box Logic Controls
 
